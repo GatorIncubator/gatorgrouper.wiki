@@ -21,6 +21,8 @@ Each team can decide how to name the branches off of their own issue branches; h
 
 Each pull request to merge into `master` requires the reviews and approvals of 4 out of 7 project managers.   
 
+---
+
 Please include logging statements throughout your code so that users can verify that the program is running as expected and developers can more easily debug if something does go wrong. To log, include the following code (as they are needed) in your files:
 
 ```
